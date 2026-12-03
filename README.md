@@ -28,3 +28,6 @@ This project demonstrates:
 - Commits and branch merging
 - Merge conflict creation and resolution
 - Remote repository operations (push and pull)
+
+## Project Status
+Project Status: Stable on master
