@@ -32,4 +32,12 @@ public class Student {
     public void updateMarks(double marks) {
         this.marks = marks;
     }
+    public static Student searchStudent(Student[] students, int id) {
+    for (Student student : students) {
+        if (student.getStudentId() == id) {
+            return student;
+        }
+    }
+    return null;
+}
 }
