@@ -31,3 +31,6 @@ This project demonstrates:
 
 ## Project Status
 Project Status: Final version after merge conflict resolution
+
+## Remote Repository
+This project is connected to GitHub and demonstrates remote push and pull operations.
