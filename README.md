@@ -30,4 +30,4 @@ This project demonstrates:
 - Remote repository operations (push and pull)
 
 ## Project Status
-Project Status: Updated in feature branch
+Project Status: Updated from conflict-demo branch
